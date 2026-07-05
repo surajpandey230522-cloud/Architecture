@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>ARCHI · TECTURE — full site</title>
+      <link rel="stylesheet" href="style.css">
+  <!-- Font & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="logo" id="logoHome"><span class="arch">ARCHI</span><span class="tecture">·TECTURE</span></div>
+    <div class="nav-links" id="navLinks">
+      <a class="active" data-page="home">Home</a>
+      <a data-page="work">Work</a>
+      <a data-page="about">About us</a>
+      <a data-page="news">News</a>
+      <a data-page="contact">Contact us</a>
+      <a href="#" class="lang">FR</a>
+    </div>
+    <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+  </nav>
+
+  <!-- ========== PAGE: HOME ========== -->
+  <div id="page-home" class="page active">
+    <div class="hero">
+      <div class="hero-left">
+        <h1>DESIGN <span class="thin">STUDIO</span></h1>
+        <div class="sub">creative · elegant · code</div>
+      </div>
+      <div class="hero-right">
+        <div class="studio-tag">LAKE VIEW <br>STUDIO</div>
+        <button class="view-project" onclick="navigateTo('work')">VIEW PROJECT</button>
+      </div>
+    </div>
+
+    <div class="quote-banner">
+      <p><i class="fas fa-quote-left"></i> Keep away from people who try to belittle your ambitions. Small people always do that, but the really great — Friendly neighbour there that power. Architecture Theme. <i class="fas fa-quote-right"></i></p>
+      <div class="small-note">— who try to belittle your ambitions · Small people always do that</div>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-item"><div class="icon"><i class="fas fa-pen-ruler"></i></div><h3>INTERIOR</h3><p>who try to belittle your ambitions Small people always do that but the really great.</p><span class="pill">CONCEPT</span></div>
+      <div class="service-item"><div class="icon"><i class="fas fa-cubes"></i></div><h3>CONSTRUCT</h3><p>who try to belittle your ambitions Small people always do that but the really great.</p><span class="pill">COLLABORATE</span></div>
+      <div class="service-item"><div class="icon"><i class="fas fa-check-circle"></i></div><h3>COMPLETE</h3><p>who try to belittle your ambitions Small people always do that but the really great.</p><span class="pill">FINISH</span></div>
+      <div class="service-item"><div class="icon"><i class="fas fa-arrow-up-right-dots"></i></div><h3>POWER</h3><p>who try to belittle your ambitions Small people always do that but the really great.</p><span class="pill">ARCHITECTURE</span></div>
+    </div>
+
+    <div class="projects-section">
+      <div class="section-label"><h2>INTELLIGENT <span>PROJECTS</span></h2><span class="sub-label">who try to belittle · really great</span></div>
+      <div class="project-cards">
+
+        <div class="project-card"><div class="img-placeholder" id="hill">HILLSIDE</div><div class="card-body"><h4>HILLSIDE RESIDENCE</h4><div class="tags"><span>Design</span><span>Housing</span></div><div class="meta"><span>▼ 2025</span><span> <i class="far fa-heart"></i> 24</span></div></div>
+
+        </div>
+
+        <div class="project-card"><div class="img-placeholder"id="place">NORWEGIAN</div><div class="card-body"><h4>NORWEGIAN OPERA</h4><div class="tags"><span>Cultural</span><span>Museum</span></div><div class="meta"><span>▼ 2024</span><span> <i class="far fa-heart"></i> 18</span></div></div></div>
+        <div class="project-card"><div class="img-placeholder" id="sum">MODERN FLAT</div><div class="card-body"><h4>MODERN FLAT</h4><div class="tags"><span>Night Club</span><span>Gym</span></div><div class="meta"><span>▼ 2023</span><span> <i class="far fa-heart"></i> 31</span></div></div></div>
+        <div class="project-card"><div class="img-placeholder" id="pull">MAGCIES</div><div class="card-body"><h4>MAGCIES CARING CENTER</h4><div class="tags"><span>Studios</span><span>Work</span></div><div class="meta"><span>▼ 2025</span><span> <i class="far fa-heart"></i> 12</span></div></div></div>
+      </div>
+    </div>
+
+    <div class="second-quote">
+      <div class="quote-inner"><p><i class="fas fa-quote-left"></i> Keep away from people who try to belittle your ambitions. Small people always do that but the really great. Friendly neighbour there that power. <i class="fas fa-quote-right"></i></p><button class="read-more" onclick="navigateTo('about')">READ MORE</button></div>
+    </div>
+  </div>
+
+  <!-- ========== PAGE: WORK ========== -->
+  <div id="page-work" class="page">
+    <h2 class="page-title">WORK</h2>
+    <p class="page-sub">Knowledge across all building types — from residential to cultural, mixed-use to sacred.</p>
+    <div class="work-grid">
+      <div class="work-item"><i class="fas fa-home"></i><h3>Residential</h3><p>Hillside residences, urban flats, lakeside studios. Sustainable, light-filled, human scale.</p><span class="tag">Design · Housing</span></div>
+      <div class="work-item"><i class="fas fa-landmark"></i><h3>Cultural & Museum</h3><p>Norwegian Opera, Maggie’s Caring Center, pavilions. Space for art, memory, and community.</p><span class="tag">Cultural · Museum</span></div>
+      <div class="work-item"><i class="fas fa-city"></i><h3>Mixed-Use</h3><p>Night clubs, gyms, creative studios. Adaptive reuse and energetic public spaces.</p><span class="tag">Night Club · Gym</span></div>
+      <div class="work-item"><i class="fas fa-school"></i><h3>Education & Civic</h3><p>Libraries, schools, civic halls. Designing for learning, gathering, and future generations.</p><span class="tag">Education · Civic</span></div>
+      <div class="work-item"><i class="fas fa-tree"></i><h3>Landscape & Urban</h3><p>Parks, waterfronts, masterplans. Architecture rooted in ecology and public life.</p><span class="tag">Urban · Landscape</span></div>
+      <div class="work-item"><i class="fas fa-church"></i><h3>Sacred & Spiritual</h3><p>Chapels, meditation centres. Materiality, light, and silence for contemplation.</p><span class="tag">Sacred · Spiritual</span></div>
+    </div>
+  </div>
+
+  <!-- ========== PAGE: ABOUT US ========== -->
+  <div id="page-about" class="page">
+    <div class="about-hero">
+      <div class="about-text">
+        <h2>Architecture as knowledge</h2>
+        <p>We are a studio of architects, engineers, and thinkers. Our work is rooted in the belief that architecture is a cultural act — a synthesis of art, science, and human need.</p>
+        <p>From the scale of a doorknob to the masterplan of a city, we engage with materiality, light, climate, and history. Our approach is research-driven, collaborative, and deeply attentive to context.</p>
+        <p><strong>“Small people always do that but the really great.”</strong> — we build for the long view.</p>
+      </div>
+      <div class="about-stats">
+        <div class="stat"><h4>15+</h4><p>Years of practice</p></div>
+        <div class="stat"><h4>120+</h4><p>Projects completed</p></div>
+        <div class="stat"><h4>20+</h4><p>Awards & distinctions</p></div>
+        <div class="stat"><h4>6</h4><p>Continents · global reach</p></div>
+      </div>
+    </div>
+    <h3 style="font-size:24px; font-weight:600; margin-top:20px;">Architectural knowledge areas</h3>
+    <div class="knowledge-grid">
+      <div class="knowledge-card"><h4>Structural Integrity</h4><p>Innovative structural systems, seismic design, long-span solutions.</p></div>
+      <div class="knowledge-card"><h4>Environmental Design</h4><p>Passive strategies, net-zero ready, bioclimatic architecture.</p></div>
+      <div class="knowledge-card"><h4>Material Innovation</h4><p>Timber, rammed earth, recycled composites, and low-carbon concrete.</p></div>
+      <div class="knowledge-card"><h4>Heritage & Conservation</h4><p>Adaptive reuse, restoration, and contemporary interventions in historic fabric.</p></div>
+      <div class="knowledge-card"><h4>Urban Acupuncture</h4><p>Small-scale interventions that regenerate public space and community.</p></div>
+      <div class="knowledge-card"><h4>Digital Craft</h4><p>BIM, computational design, robotic fabrication, and VR/AR for client engagement.</p></div>
+    </div>
+  </div>
+
+  <!-- ========== PAGE: NEWS ========== -->
+  <div id="page-news" class="page">
+    <h2 class="page-title">NEWS</h2>
+    <p class="page-sub">Latest from the studio — projects, exhibitions, and thoughts.</p>
+    <div class="news-list">
+      <div class="news-item"><span class="date">03 JUL 2026</span><div><h4>Hillside Residence shortlisted for AR House</h4><p>Our hillside project in Norway recognised for its sensitive integration with landscape.</p></div></div>
+      <div class="news-item"><span class="date">15 JUN 2026</span><div><h4>Maggie’s Caring Center opens in London</h4><p>A new space for care and community, designed with warmth and privacy.</p></div></div>
+      <div class="news-item"><span class="date">22 MAY 2026</span><div><h4>Norwegian Opera wins European Museum Award</h4><p>The jury praised the building’s acoustics and public engagement.</p></div></div>
+      <div class="news-item"><span class="date">08 APR 2026</span><div><h4>Studio expands to Copenhagen</h4><p>New office in the Nordhavn district to strengthen our Scandinavian practice.</p></div></div>
+      <div class="news-item"><span class="date">01 MAR 2026</span><div><h4>“Small people” — lecture series at ETH Zurich</h4><p>Our founding partner speaks on ambition, humility, and architecture.</p></div></div>
+    </div>
+  </div>
+
+  <!-- ========== PAGE: CONTACT ========== -->
+  <div id="page-contact" class="page">
+    <h2 class="page-title">CONTACT</h2>
+    <p class="page-sub">We’d love to hear about your project. Fill in the form or reach out directly.</p>
+    <div class="contact-wrap">
+      <div class="contact-form">
+        <form id="contactForm">
+          <input type="text" id="name" placeholder="Full name" required>
+          <input type="email" id="name2"  placeholder="Email address" required>
+          <input type="text"  id="name3"  placeholder="Subject">
+          <textarea id="name4"  placeholder="Tell us about your project, ideas, or collaboration..."></textarea>
+          <button  id="name5"  type="submit">Send message <i class="fas fa-arrow-right" style="margin-left:8px;"></i></button>
+        </form>
+      </div>
+      <div class="contact-info">
+        <h4><i class="fas fa-map-pin"></i> Studio</h4>
+        <p>Architecture Theme · Lake View Studio<br>Oslo / Copenhagen / London</p>
+        <h4><i class="fas fa-envelope"></i> Email</h4>
+        <p>studio@architectheme.com</p>
+        <h4><i class="fas fa-phone"></i> Phone</h4>
+        <p>+47 123 45 678</p>
+        <h4><i class="fas fa-clock"></i> Hours</h4>
+        <p>Mon–Fri 09:00 – 18:00 (CET)</p>
+        <p style="margin-top:20px; font-style:italic; color:#666;">“Small people always do that but the really great.”</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div>© 2026 ARCHI·TECTURE —  <span class="text-muted">who try to belittle</span></div>
+    <div class="social">
+      <i class="fab fa-instagram"></i>
+      <i class="fab fa-vimeo-v"></i>
+      <i class="fab fa-behance"></i>
+      <i class="fab fa-pinterest"></i>
+    </div>
+  </footer>
+</div>
+    <script src="script.js"></script>
+</body>
+
+</html>
